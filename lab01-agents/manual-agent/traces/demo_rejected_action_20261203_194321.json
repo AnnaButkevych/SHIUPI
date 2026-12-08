@@ -1,0 +1,47 @@
+{
+  "source": "scripted",
+  "goal": "Що таке rebase?",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "actions": 2,
+  "tokens": 0,
+  "final_answer": "rebase переносить коміти.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "rejected",
+      "arguments": null,
+      "decision_summary": "",
+      "rejected": {
+        "action": "search_google",
+        "arguments": {
+          "q": "git rebase"
+        },
+        "decision_summary": "Search the web."
+      },
+      "observation": "ERROR: unknown action: 'search_google'",
+      "seconds": 0.0
+    },
+    {
+      "step": 2,
+      "action": "lookup_git_command",
+      "arguments": {
+        "name": "rebase"
+      },
+      "decision_summary": "Fix: use the allowed action.",
+      "observation": "rebase: git rebase переносить коміти поточної гілки на нову базу: відтворює їх по одному поверх іншого коміту, створюючи нові коміти з новими хешами. Історія стає лінійною, але переписується, тому не слід робити rebase комітів, які вже опубліковано для інших.",
+      "seconds": 0.0
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "rebase переносить коміти."
+      },
+      "decision_summary": "Enough data.",
+      "observation": null,
+      "seconds": 0.0
+    }
+  ]
+}

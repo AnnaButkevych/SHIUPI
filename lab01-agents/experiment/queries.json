@@ -1,0 +1,8 @@
+[
+  {"id": 1, "type": "A", "query": "Розкажи про команду git rebase"},
+  {"id": 2, "type": "B", "query": "Порівняй git merge і git rebase"},
+  {"id": 3, "type": "C", "query": "Чим відрізняються merge, rebase і cherry-pick?"},
+  {"id": 4, "type": "D", "query": "Опиши команду git stash"},
+  {"id": 5, "type": "E", "query": "Що таке система контролю версій?"},
+  {"id": 6, "type": "F", "query": "Що робить git reset і чи переписує він історію?"}
+]
