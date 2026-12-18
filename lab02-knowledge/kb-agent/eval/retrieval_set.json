@@ -1,0 +1,109 @@
+{
+  "_note": "ЧЕРНЕТКА: очікувані нотатки відповідають каркасу сховища. Перевірте їх і змініть запити під свої нотатки.",
+  "in_base": [
+    {
+      "id": "q01",
+      "query": "Чим rebase відрізняється від merge?",
+      "expected": [
+        "Git rebase",
+        "Git merge"
+      ]
+    },
+    {
+      "id": "q02",
+      "query": "Як перенести один коміт в іншу гілку?",
+      "expected": [
+        "Git cherry-pick"
+      ]
+    },
+    {
+      "id": "q03",
+      "query": "Як скасувати коміт, який уже опубліковано?",
+      "expected": [
+        "Git reset and revert"
+      ]
+    },
+    {
+      "id": "q04",
+      "query": "Як тимчасово відкласти незакомічені зміни?",
+      "expected": [
+        "Git stash"
+      ]
+    },
+    {
+      "id": "q05",
+      "query": "Що таке trunk-based development?",
+      "expected": [
+        "Trunk-based development"
+      ]
+    },
+    {
+      "id": "q06",
+      "query": "Які гілки є в GitFlow і для чого вони?",
+      "expected": [
+        "GitFlow"
+      ]
+    },
+    {
+      "id": "q07",
+      "query": "Для чого потрібні feature flags при частій інтеграції?",
+      "expected": [
+        "Feature flags"
+      ]
+    },
+    {
+      "id": "q08",
+      "query": "Як підтримувати випущені версії у релізних гілках?",
+      "expected": [
+        "Release branches"
+      ]
+    },
+    {
+      "id": "q09",
+      "query": "Що дає захист гілок у репозиторії?",
+      "expected": [
+        "Branch protection"
+      ]
+    },
+    {
+      "id": "q10",
+      "query": "Яким має бути розмір pull request?",
+      "expected": [
+        "Change size",
+        "Pull request"
+      ]
+    },
+    {
+      "id": "q11",
+      "query": "Що перевіряти під час код-рев’ю?",
+      "expected": [
+        "Review checklist"
+      ]
+    },
+    {
+      "id": "q12",
+      "query": "Як розв’язати конфлікт злиття?",
+      "expected": [
+        "Merge conflicts",
+        "Resolution strategies"
+      ]
+    },
+    {
+      "id": "q13",
+      "query": "Що таке GitHub Flow?",
+      "expected": [
+        "GitHub Flow"
+      ]
+    }
+  ],
+  "out_of_base": [
+    {
+      "id": "o01",
+      "query": "Як налаштувати Kubernetes ingress для TLS?"
+    },
+    {
+      "id": "o02",
+      "query": "Який рецепт борщу з буряком?"
+    }
+  ]
+}

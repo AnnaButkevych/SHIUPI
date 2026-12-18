@@ -1,0 +1,25 @@
+# ЛР 4, просунуте завдання: запуск робочого місця в контейнері.
+# Ключ береться зі змінної оточення оболонки або файлу .env ПОРУЧ із цим файлом (у образ і в Git не потрапляє).
+# УВАГА: цей файл перевірено лише на коректність структури (tests/test_server_e2e.py); образ не збирався (немає Docker).
+services:
+  workbench:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      OBSIDIAN_VAULT: /vault
+      CHROMA_PATH: /chroma
+      WORKBENCH_DB: /data/workbench.db
+      EMBED_MODEL: ${EMBED_MODEL:-gemini-embedding-001}
+      EMBED_DIM: ${EMBED_DIM:-768}
+      KB_MAX_DISTANCE: ${KB_MAX_DISTANCE:-0.45}
+    volumes:
+      - ${VAULT_DIR:-../lab02-knowledge/kb-vault}:/vault
+      - ${CHROMA_DIR:-../lab02-knowledge/kb-agent/chroma_data}:/chroma
+      - workbench-data:/data
+    restart: unless-stopped
+
+volumes:
+  workbench-data:

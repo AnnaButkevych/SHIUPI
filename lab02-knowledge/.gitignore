@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+chroma_data/
+traces/
+kb-vault/.obsidian/workspace.json
+kb-vault/.obsidian/workspaces.json
+.DS_Store

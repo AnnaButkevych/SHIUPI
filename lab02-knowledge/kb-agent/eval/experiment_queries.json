@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "type": "A",
+    "query": "Що таке GitFlow?"
+  },
+  {
+    "id": 2,
+    "type": "B",
+    "query": "Trunk-based development чи GitFlow для команди з щотижневими релізами?"
+  },
+  {
+    "id": 3,
+    "type": "C",
+    "query": "Порівняй rebase, merge і cherry-pick у контексті підтримки релізних гілок"
+  },
+  {
+    "id": 4,
+    "type": "D",
+    "query": "Як налаштувати Kubernetes ingress для TLS?"
+  },
+  {
+    "id": 5,
+    "type": "E",
+    "query": "Для чого взагалі потрібна система контролю версій?"
+  }
+]

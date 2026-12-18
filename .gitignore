@@ -29,6 +29,10 @@ go.work.sum
 # env file
 .env
 
+# Obsidian's machine-specific UI state
+kb-vault/.obsidian/workspace.json
+kb-vault/.obsidian/workspaces.json
+
 # Editor/IDE
 # .idea/
 # .vscode/

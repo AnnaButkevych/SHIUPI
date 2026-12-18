@@ -11,7 +11,7 @@ from .errors import DecisionError
 
 load_dotenv()
 
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 MODEL_TIMEOUT_MS = 120_000
 MODEL_RETRY_OPTIONS = types.HttpRetryOptions(
     attempts=2,

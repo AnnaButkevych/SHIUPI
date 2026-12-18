@@ -23,7 +23,7 @@ from .environment import lookup_git_command, rewrites_history
 
 load_dotenv()
 
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-3.5-flash-lite"
 MODEL_TIMEOUT_MS = 120_000
 MODEL_RETRY_OPTIONS = types.HttpRetryOptions(
     attempts=2,

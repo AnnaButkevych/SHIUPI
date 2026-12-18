@@ -1,0 +1,150 @@
+{
+  "source": "scripted",
+  "query": "Створи CI для Python-проєкту з pytest і деплоєм на GitHub Pages",
+  "llm_calls": {
+    "pipeline_writer": 2,
+    "security_reviewer": 2,
+    "cost_reviewer": 2,
+    "devops_lead": 2
+  },
+  "trace": [
+    {
+      "t": 0.0,
+      "node": "validate_request",
+      "path": "ci_team@1/validate_request@1",
+      "route": "ok",
+      "output": "{'ok': True}"
+    },
+    {
+      "t": 0.0,
+      "node": "pipeline_writer",
+      "path": "ci_team@1/pipeline_writer@1",
+      "route": null,
+      "output": "{'yaml_text': 'name: CI\\non:\\n  push:\\n    branches: [main]\\npermissions:\\n  contents: read\\njobs:\\n  test:\\n    runs-on: ubuntu-latest\\n    timeout-minutes: 10\\n    steps:\\n      - uses: actions/checkout@v4\\n      - uses: actions/setup-pyt"
+    },
+    {
+      "t": 0.01,
+      "node": "check_draft",
+      "path": "ci_team@1/check_draft@1",
+      "route": "valid",
+      "output": "{'valid': True, 'actions': ['actions/checkout@v4', 'actions/setup-python@v5']}"
+    },
+    {
+      "t": 0.01,
+      "node": "security_reviewer",
+      "path": "ci_team@1/security_reviewer@1",
+      "route": null,
+      "output": "{'findings': [], 'score': 9, 'approved': True}"
+    },
+    {
+      "t": 0.01,
+      "node": "cost_reviewer",
+      "path": "ci_team@1/cost_reviewer@1",
+      "route": null,
+      "output": "{'findings': [], 'score': 8, 'estimated_minutes_per_run': 4}"
+    },
+    {
+      "t": 0.01,
+      "node": "reviews_join",
+      "path": "ci_team@1/reviews_join@1",
+      "route": null,
+      "output": "{'security_reviewer': {'findings': [], 'score': 9, 'approved': True}, 'cost_reviewer': {'findings': [], 'score': 8, 'estimated_minutes_per_run': 4}}"
+    },
+    {
+      "t": 0.01,
+      "node": "merge_reviews",
+      "path": "ci_team@1/merge_reviews@1",
+      "route": null,
+      "output": "{'merged': True}"
+    },
+    {
+      "t": 0.01,
+      "node": "devops_lead",
+      "path": "ci_team@1/devops_lead@1",
+      "route": null,
+      "output": "{'verdict': 'revise', 'final_yaml': 'name: CI\\non:\\n  push:\\n    branches: [main]\\npermissions:\\n  contents: read\\njobs:\\n  test:\\n    runs-on: ubuntu-latest\\n    timeout-minutes: 10\\n    steps:\\n      - uses: actions/checkout@v4\\n      - u"
+    },
+    {
+      "t": 0.01,
+      "node": "decide",
+      "path": "ci_team@1/decide@1",
+      "route": "revise",
+      "output": "revise"
+    },
+    {
+      "t": 0.02,
+      "node": "pipeline_writer",
+      "path": "ci_team@1/pipeline_writer@2",
+      "route": null,
+      "output": "{'yaml_text': 'name: CI\\non:\\n  push:\\n    branches: [main]\\npermissions:\\n  contents: read\\njobs:\\n  test:\\n    runs-on: ubuntu-latest\\n    timeout-minutes: 10\\n    steps:\\n      - uses: actions/checkout@v4\\n      - uses: actions/setup-pyt"
+    },
+    {
+      "t": 0.02,
+      "node": "check_draft",
+      "path": "ci_team@1/check_draft@2",
+      "route": "valid",
+      "output": "{'valid': True, 'actions': ['actions/checkout@v4', 'actions/setup-python@v5']}"
+    },
+    {
+      "t": 0.02,
+      "node": "security_reviewer",
+      "path": "ci_team@1/security_reviewer@2",
+      "route": null,
+      "output": "{'findings': [], 'score': 9, 'approved': True}"
+    },
+    {
+      "t": 0.02,
+      "node": "cost_reviewer",
+      "path": "ci_team@1/cost_reviewer@2",
+      "route": null,
+      "output": "{'findings': [], 'score': 8, 'estimated_minutes_per_run': 4}"
+    },
+    {
+      "t": 0.02,
+      "node": "reviews_join",
+      "path": "ci_team@1/reviews_join@2",
+      "route": null,
+      "output": "{'security_reviewer': {'findings': [], 'score': 9, 'approved': True}, 'cost_reviewer': {'findings': [], 'score': 8, 'estimated_minutes_per_run': 4}}"
+    },
+    {
+      "t": 0.02,
+      "node": "merge_reviews",
+      "path": "ci_team@1/merge_reviews@2",
+      "route": null,
+      "output": "{'merged': True}"
+    },
+    {
+      "t": 0.03,
+      "node": "devops_lead",
+      "path": "ci_team@1/devops_lead@2",
+      "route": null,
+      "output": "{'verdict': 'approve', 'final_yaml': 'name: CI\\non:\\n  push:\\n    branches: [main]\\npermissions:\\n  contents: read\\njobs:\\n  test:\\n    runs-on: ubuntu-latest\\n    timeout-minutes: 10\\n    steps:\\n      - uses: actions/checkout@v4\\n      - "
+    },
+    {
+      "t": 0.03,
+      "node": "decide",
+      "path": "ci_team@1/decide@2",
+      "route": "done",
+      "output": "approved"
+    },
+    {
+      "t": 0.03,
+      "node": "build_report",
+      "path": "ci_team@1/build_report@1",
+      "route": null,
+      "output": "{'status': 'approved', 'iterations': 1, 'workflow_yaml': 'name: CI\\non:\\n  push:\\n    branches: [main]\\npermissions:\\n  contents: read\\njobs:\\n  test:\\n    runs-on: ubuntu-latest\\n    timeout-minutes: 10\\n    steps:\\n      - uses: actions/c"
+    }
+  ],
+  "output": {
+    "status": "approved",
+    "iterations": 1,
+    "workflow_yaml": "name: CI\non:\n  push:\n    branches: [main]\npermissions:\n  contents: read\njobs:\n  test:\n    runs-on: ubuntu-latest\n    timeout-minutes: 10\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n      - run: pytest\n",
+    "security_score": 9,
+    "cost_score": 8,
+    "estimated_minutes_per_run": 4,
+    "actions": [
+      "actions/checkout@v4",
+      "actions/setup-python@v5"
+    ]
+  }
+}

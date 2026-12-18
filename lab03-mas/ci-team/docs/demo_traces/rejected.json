@@ -1,0 +1,26 @@
+{
+  "source": "scripted",
+  "query": "ok",
+  "llm_calls": {},
+  "trace": [
+    {
+      "t": 0.0,
+      "node": "validate_request",
+      "path": "ci_team@1/validate_request@1",
+      "route": "rejected",
+      "output": "{'rejected': 'request is too short (< 15 characters)'}"
+    },
+    {
+      "t": 0.0,
+      "node": "build_report",
+      "path": "ci_team@1/build_report@1",
+      "route": null,
+      "output": "{'status': 'rejected', 'iterations': 0, 'reason': 'request is too short (< 15 characters)'}"
+    }
+  ],
+  "output": {
+    "status": "rejected",
+    "iterations": 0,
+    "reason": "request is too short (< 15 characters)"
+  }
+}
